@@ -1,6 +1,14 @@
 ---
 name: seedance-video
-description: "Generate AI videos using ByteDance Seedance. Use when the user wants to: (1) generate videos from text prompts, (2) generate videos from images (first frame, first+last frame, reference images), or (3) query/manage video generation tasks. Supports Seedance 1.5 Pro (with audio), 1.0 Pro, 1.0 Pro Fast, and 1.0 Lite models."
+description: >
+  使用字节跳动 Seedance 生成 AI 视频：文生视频、图生视频（首帧/首尾帧/参考图）、
+  异步任务查询。支持 Seedance 1.5 Pro（带音频）等多个模型。
+  Use when: (1) 用户说"生成视频"/"做个视频"/"AI视频"/"text to video",
+  (2) 用户要求根据图片生成视频/动画/"图生视频"/"image to video",
+  (3) 用户提到 Seedance/字节视频生成,
+  (4) 用户说"帮我做段视频"/"生成一段动画"。
+  NOT for: 从已有视频中抽帧/截图（用 video-frames）、
+  视频剪辑/转码/格式转换（用 ffmpeg 直接操作）、实拍视频处理。
 version: 1.0.0
 category: file-generation
 argument-hint: "[text prompt or task ID]"
